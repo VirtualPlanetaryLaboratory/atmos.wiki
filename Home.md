@@ -8,8 +8,8 @@ The model development was supported by NASA Astrobiology Institute's Virtual Pla
 
 ***
 
-Contributors and Development History
+[[Contributors and Development History]]
 
-How do you run Atmos?
+[[How do you run Atmos?]]
 
-What does the converged output looks like?
+[[What does the converged output looks like?]]
